@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto – Hoja de vida</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="header">
+    <div class="header__perfil">
+      <img
+        src="img/fotoperfil2.jpg"
+        alt="Foto de perfil"
+        class="header__foto"
+      />
+      <div class="header__info">
+        <h1 class="header__nombre">Miguel Rivera</h1>
+        <p class="header__cargo">Desarrollador Web Frontend</p>
+        <p class="header__contacto"> Popayán, Colombia |  miguelinchima24@email.com |  +57 323 401 3105</p>
+      </div>
+    </div>
+  </header>
+
+
+  <nav class="nav">
+    <ul class="nav__lista">
+      <li class="nav__item"><a href="index.html" class="nav__enlace">Inicio</a></li>
+      <li class="nav__item"><a href="perfil.html" class="nav__enlace">Perfil Profesional</a></li>
+      <li class="nav__item"><a href="experiencia.html" class="nav__enlace">Experiencia Laboral</a></li>
+      <li class="nav__item"><a href="contacto.html" class="nav__enlace nav__enlace--activo">Contacto</a></li>
+    </ul>
+  </nav>
+
+  
+  <main class="main">
+    <section class="seccion">
+      <h2 class="seccion__titulo">Formulario de Contacto</h2>
+      <p class="seccion__texto">¿Tiene algo pa decirme? hableme al interno.</p>
+
+      <form class="formulario" action="#" method="POST">
+
+        <div class="formulario__grupo">
+          <label for="nombre" class="formulario__etiqueta">Nombre completo</label>
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            class="formulario__input"
+            placeholder="Tu nombre"
+            required
+          />
+        </div>
+
+        <div class="formulario__grupo">
+          <label for="email" class="formulario__etiqueta">Correo</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            class="formulario__input"
+            placeholder="tu correo"
+            required
+          />
+        </div>
+
+        <div class="formulario__grupo">
+          <label for="asunto" class="formulario__etiqueta">Asunto</label>
+          <input
+            type="text"
+            id="asunto"
+            name="asunto"
+            class="formulario__input"
+            placeholder="Motivo del mensaje"
+          />
+        </div>
+
+        <div class="formulario__grupo">
+          <label for="mensaje" class="formulario__etiqueta">Mensaje</label>
+          <textarea
+            id="mensaje"
+            name="mensaje"
+            class="formulario__textarea"
+            rows="5"
+            placeholder="Hableme aqui..."
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="formulario__boton">Enviar mensaje</button>
+
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer footer--contacto">
+    <div class="footer__datos">
+      <p><strong>Miguel Rivera</strong></p>
+      <p>miguelinchima24@gmail.com</p>
+      <p>+57 323 401 3105</p>
+      <p><a href="https://github.com/miguelrivera420" target="_blank" class="footer__enlace">https://github.com/miguelrivera420</a></p>
+    </div>
+    <p class="footer__copy"> 2025 Miguel Rivera · Hoja de vida</p>
+  </footer>
+
+</body>
+</html>
